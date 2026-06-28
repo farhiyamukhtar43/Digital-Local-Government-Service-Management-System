@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "682113707581",
+    "project_id": "govern-6708a",
+    "storage_bucket": "govern-6708a.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:682113707581:android:58573d59ca0f32cda50454",
+        "android_client_info": {
+          "package_name": "com.govern.app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyD82OwRFN7CTUHEvn6kzSKdNLj3RfYG8VA"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
